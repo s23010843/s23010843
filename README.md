@@ -1,5 +1,8 @@
 # 👋 Hi, I’m @s23010843
 
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mnmaman&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mnmaman&layout=compact&theme=tokyonight)
+
 ## I’m interested in:
 
 - **Web Development:**
