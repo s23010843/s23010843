@@ -1,7 +1,7 @@
 # 👋 Hi, I’m @s23010843
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=mnmaman&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=mnmaman&layout=compact&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=s23010843&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=s23010843&layout=compact&theme=tokyonight)
 
 ## I’m interested in:
 
@@ -69,6 +69,12 @@
 
 ## ⚡ Fun fact:
 - I love solving coding challenges and recently built a personal project to automate my daily tasks! It’s a work-in-progress, but it’s been super fun experimenting with automation in Python and JavaScript!
+
+## 🔥 GitHub Streak
+![GitHub Streak](https://streak-stats.demolab.com/?user=s23010843&theme=tokyonight)
+
+## 🗓️ Contributions
+![Contributions](https://ghchart.rshah.org/s23010843)
 
 
 ## 📫 How to reach me:
